@@ -1,0 +1,7 @@
+{
+  "name": "Fyn",
+  "description": "Tu dinero, claro y bajo control. Aplicación de gestión financiera inteligente.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
